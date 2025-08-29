@@ -1,0 +1,1297 @@
+:root {
+    --dark-color: #19283f;
+    --green-color: #33d1cc;
+    --red-color: #ff3150;
+    --yellow-color: #ffc400;
+    --section-color: #eff7fa;
+    --grey-color: #918a8a;
+    --white-color: #ffffff;
+}
+
+html {
+    scroll-behavior: smooth;
+
+}
+
+
+* {
+
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+
+header {
+    height: fit-content;
+    position: fixed;
+    background-color: #19283f;
+    width: 100%;
+    display: flex;
+    animation: fade-in 1s ease-in-out 1 forwards;
+
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+:target header {
+    animation: fade-in 1s ease-in-out 1 forwards;
+
+}
+
+@keyframes fade-in {
+    from {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+@keyframes fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(70px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fade-left {
+    from {
+        opacity: 0;
+        transform: translateX(-70px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+@keyframes fade-right {
+    from {
+        opacity: 0;
+        transform: translateX(70px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+@keyframes fade-down {
+    from {
+        opacity: 0;
+        transform: translateY(-70px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+@keyframes fade-out {
+    from {
+        opacity: 0;
+        transform: scale(1.3);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+header img {
+    cursor: pointer;
+}
+
+header nav {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    position: relative;
+    left: 34px;
+}
+
+header nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+    list-style: none;
+    padding-right: 12px;
+    border-right: 2px solid #33d1cc;
+}
+
+header nav ul li a {
+
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+    transition: all 0.4s ease-in-out;
+}
+
+header nav ul li a.active {
+    color: var(--green-color);
+}
+
+header nav ul li a:hover {
+    color: var(--green-color);
+}
+
+header nav i {
+    color: var(--green-color);
+    font-size: 20px;
+    transition: all 0.4s ease-in-out;
+    padding-right: 6px;
+    cursor: pointer;
+}
+
+header nav i:hover {
+    color: var(--red-color);
+}
+
+header nav button {
+    padding: 10px 15px;
+    background-color: var(--red-color);
+    border: none;
+    border-radius: 25px;
+    color: var(--yellow-color);
+    font-weight: bolder;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.4s ease-in-out;
+}
+
+header nav button:hover {
+    background-color: var(--yellow-color);
+    color: var(--red-color);
+}
+
+/** section1 */
+.section1 {
+    background-color: var(--dark-color);
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: #eff7fa;
+    gap: 40px;
+}
+
+.section1 .content {
+    text-align: center;
+    animation: fade-up 1s ease-in-out;
+
+
+
+}
+
+
+
+.section1 .content h1 {
+    font-size: 42px;
+    font-weight: bolder;
+    padding-bottom: 7px;
+}
+
+.section1 .content p {
+    font-size: 16px;
+    font-weight: bolder;
+    color: var(--grey-color);
+}
+
+.section1 button {
+    padding: 10px 15px;
+    background-color: var(--red-color);
+    border-radius: 25px;
+    border: 1px solid var(--red-color);
+    color: var(--yellow-color);
+    font-weight: bolder;
+    font-size: 16px;
+    transition: all 0.4s ease-in-out;
+    animation: fade-up 1s ease-in-out 1 forwards;
+
+    cursor: pointer
+}
+
+.section1 button:hover {
+    border: 1px solid var(--red-color);
+    background: transparent;
+    color: var(--red-color);
+}
+
+.section2 {
+    background: var(--white-color);
+    width: 100%;
+    height: fit-content;
+}
+
+.section2 .content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 130px;
+
+}
+
+.section2 .content .text {
+    text-align: center;
+    animation: fade-down 1.3s ease-in-out;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+
+}
+
+.section2 .content .text h1 {
+    font-size: 40px;
+    font-weight: bolder;
+    padding-bottom: 7px;
+}
+
+.section2 .content .text p {
+    font-size: 19px;
+    /* font-weight: bolder; */
+    color: var(--grey-color);
+}
+
+.section2 .content .line {
+    width: 130px;
+    height: 2px;
+    position: relative;
+    left: 27%;
+    top: 12px;
+
+    background-color: var(--green-color);
+    animation: fade-left 1s ease-in-out 1 forwards;
+    animation-timeline: view();
+    animation-range: entry 0% cover 25%;
+}
+
+.section2 .content .cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 50px;
+    animation: fade-up 1s ease-in-out 1 forwards;
+}
+
+.section2 .content .cards .card {
+    width: 400px;
+    height: 500px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0px;
+    cursor: pointer;
+    transition: all 0.4s ease-in-out;
+}
+
+
+
+.section2 .content .cards .card .icon {
+    width: 370px;
+    height: 240px;
+    position: relative;
+    top: -5px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--green-color);
+
+}
+
+
+
+
+#num1 {
+    animation: fade-up 1s ease-in-out;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+    position: relative;
+    top: 40px;
+    color: #33d1cc35;
+    width: 400px;
+    height: 400px;
+
+}
+
+#pencil {
+    width: 200px;
+    height: 100px;
+    position: relative;
+
+}
+
+#num2 {
+    animation: fade-up 1s ease-in-out;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+    position: relative;
+    top: 40px;
+    color: #33d1cc35;
+    width: 380px;
+    height: 380px;
+
+}
+
+#tv {
+    width: 200px;
+    height: 100px;
+    position: relative;
+
+}
+
+#num3 {
+    animation: fade-up 1s ease-in-out;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+    position: relative;
+    top: 40px;
+    color: #33d1cc35;
+    width: 400px;
+    height: 400px;
+
+}
+
+#num3i {
+    width: 200px;
+    height: 100px;
+    position: relative;
+
+}
+
+.section2 .content .cards .card .text {
+    text-align: center;
+    align-self: flex-end;
+    position: relative;
+    top: 25px;
+}
+
+.section2 .content .cards .card .text h1 {
+    font-size: 30px;
+    font-weight: bolder;
+    color: var(--yellow-color);
+}
+
+.section2 .content .cards .card .text p {
+    font-size: 16px;
+    color: var(--grey-color);
+}
+
+.section3 {
+    width: 100%;
+    height: auto;
+    background-color: var(--section-color);
+
+}
+
+.section3 main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 29px;
+    padding-top: 100px;
+}
+
+.section3 main .logo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    animation: fade-up ease-in-out;
+    animation-timeline: view();
+    animation-range: entry 0% cover 50%;
+}
+
+.section3 main .logo h1 {
+    font-size: 40px;
+    font-weight: lighter;
+}
+
+.section3 main .logo p {
+    /*upper case */
+    text-transform: uppercase;
+}
+
+.section3 main .logo .line {
+    width: 130px;
+    height: 2px;
+    position: relative;
+    left: 0%;
+    top: 12px;
+    margin-bottom: 14px;
+    background-color: var(--green-color);
+}
+
+.section3 main .option {}
+
+.section3 main .option ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 33px;
+    list-style: none;
+}
+
+.section3 main .option ul li {
+    cursor: pointer;
+    animation: fade-out ease-in-out;
+    animation-timeline: view();
+    animation-range: entry 0% cover 45%;
+}
+
+.section3 main .option ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+
+    transition: all 0.4s ease-in-out;
+}
+
+.section3 main .option ul li a:hover {
+    color: var(--red-color);
+}
+
+.section3 main .option ul li a.active {
+    color: var(--yellow-color);
+    background: var(--red-color);
+    padding-right: 17px;
+    padding-left: 17px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    border-radius: 18px;
+    transition: all 0.4s ease-in-out;
+}
+
+.section3 main .apps {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 20px;
+
+}
+
+.section3 main .apps .app {
+    width: 300px;
+    height: 260px;
+    cursor: pointer;
+    background-color: var(--white-color);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    border-radius: 7px;
+    transition: all 0.4s ease-in-out;
+    position: relative;
+    overflow-x: hidden;
+    animation: fade-out ease-in-out;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+}
+
+.section3 main .apps .app::after {
+    position: absolute;
+    content: "Application";
+    top: 0;
+    left: -100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    font-weight: bold;
+    color: var(--white-color);
+    width: 100%;
+    height: 100%;
+    background-color: #33d1cc65;
+    opacity: 1;
+
+    transition: all 0.4s ease-in-out;
+    border-radius: 12px;
+
+}
+
+.section3 main .apps .app:hover::after {
+    left: 0;
+}
+
+
+
+.section3 main .apps .app img {
+    width: 98%;
+    height: 98%;
+    transition: all 0.4s ease-in-out;
+
+    border-radius: 10px;
+}
+
+.section3 main .bt button {
+    width: 160px;
+    height: 42px;
+    background-color: var(--red-color);
+    border-radius: 35px;
+    border: 1px solid var(--red-color);
+    cursor: pointer;
+    color: var(--yellow-color);
+    font-size: 20px;
+    /* font-weight: bolder; */
+    transition: all 0.4s ease-in-out;
+    margin-bottom: 50px;
+    margin-top: 29px;
+
+}
+
+.section3 main .bt button:hover {
+    background-color: transparent;
+    color: var(--red-color);
+}
+
+.section4 {
+    width: 100%;
+    height: auto;
+    background-color: var(--white-color);
+
+}
+
+.section4 main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 29px;
+    padding-top: 100px;
+}
+
+.section4 main .logo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    animation: fade-up ease-in-out;
+    animation-timeline: view();
+    animation-range: entry 0% cover 50%;
+}
+
+.section4 main .logo h1 {
+    font-size: 40px;
+    font-weight: lighter;
+}
+
+.section4 main .logo p {
+    /*upper case */
+    text-transform: uppercase;
+}
+
+.section4 main .logo .line {
+    width: 130px;
+    height: 2px;
+    position: relative;
+    left: 0%;
+    top: 12px;
+    margin-bottom: 14px;
+    background-color: var(--green-color);
+}
+
+.section4 main .logo span {
+    font-size: 16px;
+    color: var(--grey-color);
+    width: 45%;
+    text-align: center;
+    animation: fade-in ease-in-out;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+.section4 main .content {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    gap: 20px;
+
+}
+
+.section4 main .content .text {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    animation: fade-left ease-in-out;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+    position: relative;
+    left: 30px;
+}
+
+.section4 main .content .text h1 {
+    font-size: 32px;
+
+    padding-bottom: 7px;
+}
+
+.section4 main .content .text p {
+    font-size: 16px;
+    color: #3e3b3b;
+    width: 70%;
+    text-align: left;
+
+}
+
+.section4 main .content .text button {
+    width: 147px;
+    height: 38px;
+    background-color: var(--red-color);
+    border-radius: 35px;
+    border: 1px solid var(--red-color);
+    cursor: pointer;
+    color: var(--yellow-color);
+    font-size: 17px;
+    /* font-weight: bolder; */
+    transition: all 0.4s ease-in-out;
+    margin-bottom: 50px;
+    margin-top: 29px;
+
+
+}
+
+.section4 main .content .text button:hover {
+    background-color: transparent;
+    color: var(--red-color);
+}
+
+.section4 main .content .image {
+    width: 50%;
+    position: relative;
+    right: 95px;
+    animation: fade-right ease-in-out;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+}
+
+.section5 {
+    width: 100%;
+    height: auto;
+    background-color: var(--section-color);
+}
+
+.section5 main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 29px;
+    padding-top: 67px;
+}
+
+.section5 main .text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    gap: 7px;
+    animation: fade-up ease-in-out;
+    animation-timeline: view();
+    animation-range: entry 0% cover 38%;
+}
+
+.section5 main .text h1 {
+    font-size: 40px;
+    color: var(--yellow-color);
+    font-weight: light;
+}
+
+.section5 main .text p {
+    /*upper case */
+    /* text-transform: uppercase; */
+    font-size: 15px;
+    text-align: center;
+    width: 80%;
+    color: var(--grey-color);
+    margin-bottom: 12px;
+}
+
+.section5 main .cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.section5 main .cards .card {
+    width: 22%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    animation: fade-up ease-in-out;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+}
+
+.section5 main .cards .card img {
+    width: 100%;
+}
+
+.section5 main .cards .card h1 {
+    font-size: 37px;
+    font-weight: bolder;
+    background-color: var(--green-color);
+    color: var(--white-color);
+    text-align: center;
+}
+
+.section5 main .cards .card p {
+    font-size: 17px;
+    text-align: center;
+    color: var(--grey-color);
+    width: 100%;
+    background-color: var(--white-color);
+    padding: 19px 0px 19px 0px;
+}
+
+.section6 {
+    width: 100%;
+    height: auto;
+    background-color: var(--white-color);
+}
+
+.section6 main {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.section6 main div {
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+
+}
+
+.section6 main div img {
+
+    width: 22%;
+
+}
+
+.section7 {
+    width: 100%;
+    height: auto;
+    background-color: var(--dark-color);
+
+}
+
+.section7 main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 48px;
+    padding-bottom: 50px;
+}
+
+.section7 main .text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    animation: fade-in ease-in-out;
+    animation-timeline: view();
+    animation-range: entry 0% cover 27%;
+}
+
+.section7 main .text h1 {
+    font-size: 34px;
+    color: var(--white-color);
+    font-weight: lighter;
+}
+
+.section7 main .text p {
+    /*upper case */
+    /* text-transform: uppercase; */
+    font-size: 15px;
+    margin-bottom: 5px;
+    text-align: center;
+    width: 80%;
+    color: #d7c0c0;
+}
+
+.section7 main .text button {
+    width: 180px;
+    height: 40px;
+    background-color: var(--red-color);
+    border-radius: 35px;
+    border: 1px solid var(--red-color);
+    cursor: pointer;
+    color: var(--yellow-color);
+    font-size: 20px;
+    /* font-weight: bolder; */
+    transition: all 0.4s ease-in-out;
+    margin-bottom: 50px;
+    margin-top: 29px;
+}
+
+.section7 main .text button:hover {
+    background-color: transparent;
+    color: var(--red-color);
+}
+
+.section8 {
+    width: 100%;
+    height: auto;
+    background-color: var(--white-color);
+
+}
+
+.section8 main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 29px;
+    padding-top: 100px;
+}
+
+.section8 main .logo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    animation: fade-left ease-in-out;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+}
+
+.section8 main .logo h1 {
+    font-size: 40px;
+    font-weight: lighter;
+}
+
+.section8 main .logo p {
+    /*upper case */
+    text-transform: uppercase;
+    color: var(--grey-color);
+}
+
+.section8 main .logo .line {
+    width: 130px;
+    height: 2px;
+    position: relative;
+    left: 0%;
+    top: 12px;
+    margin-bottom: 14px;
+    background-color: var(--green-color);
+}
+
+.section8 main .content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.section8 main .content .cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.section8 main .content .cards .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    width: 30%;
+    background-color: rgb(241, 241, 241);
+    border: white solid 1px;
+    padding: 0px 0px 15px 0px;
+    border-radius: 5px;
+    animation: fade-right ease-in-out;
+    animation-timeline: view();
+    animation-range: entry 0% cover 28%;
+}
+
+.section8 main .content .cards .card img {
+    width: 100%;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.section8 main .content .cards .card h1 {
+    font-size: 22px;
+    font-weight: bolder;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+}
+
+.section8 main .content .cards .card p {
+    font-size: 16px;
+    color: var(--grey-color);
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.section8 main .content .btn button {
+    width: 145px;
+    height: 40px;
+    background-color: var(--red-color);
+    border-radius: 35px;
+    border: 1px solid var(--red-color);
+    cursor: pointer;
+    color: var(--yellow-color);
+    font-size: 16px;
+    /* font-weight: bolder; */
+    transition: all 0.4s ease-in-out;
+    margin-bottom: 50px;
+    margin-top: 29px;
+
+}
+
+.section8 main .content .btn button:hover {
+    background-color: transparent;
+    color: var(--red-color);
+}
+
+.section9 {
+    width: 100%;
+    height: auto;
+    background-color: var(--yellow-color);
+}
+
+.section9 main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 29px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+    width: 100%;
+}
+
+.section9 main .input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 29px;
+    width: 100%;
+
+
+}
+
+.section9 main .input input {
+    width: 50%;
+    height: 40px;
+    background: transparent;
+    outline: none;
+    border: none;
+    position: relative;
+    color: white;
+    top: -5px;
+    border-bottom: 1px solid var(--white-color);
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 16px;
+}
+
+.section9 main .input input::placeholder {
+    color: white;
+}
+
+.section9 main .input label {
+    color: black;
+    font-weight: bolder;
+    font-size: 22px;
+}
+
+.section9 main button {
+    width: 145px;
+    height: 40px;
+    background-color: black;
+    border-radius: 35px;
+    border: 1px solid black;
+    cursor: pointer;
+    color: var(--yellow-color);
+    font-size: 16px;
+    /* font-weight: bolder; */
+    transition: all 0.4s ease-in-out;
+
+    margin-top: 9px;
+}
+
+.section9 main button:hover {
+    background-color: transparent;
+    color: black;
+}
+
+footer {
+    width: 100%;
+    height: auto;
+    color: var(--white-color);
+    background: var(--dark-color);
+}
+
+footer main {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding-top: 55px;
+    padding-bottom: 64px;
+    width: 100%;
+
+}
+
+ul {
+    text-decoration: none;
+    list-style: none;
+
+}
+
+li {
+    text-decoration: none;
+    list-style: none;
+
+}
+
+footer main .div1, .div4 {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding-left: 25px;
+    gap: 20px
+}
+
+footer main .div2, .div3 {
+    width: 20%;
+}
+
+footer main .div1, .div2, .div3, .div4 {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+
+    height: 300px;
+    gap: 20px;
+    animation: fade-right ease-in-out;
+    animation-timeline: view();
+    animation-range: entry 0% cover 20%;
+
+}
+
+footer main :where(.div2, .div3, .div4) h1 {
+    font-size: 25px;
+    font-weight: bolder;
+    padding-bottom: 12px;
+}
+
+footer main :where(.div2, .div3) ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    color: var(--grey-color);
+    font-size: 16px;
+}
+
+footer main .div1 {
+    padding-left: 40px;
+    position: relative;
+    left: 5px;
+}
+
+footer main .div1 p {
+    color: var(--grey-color);
+    font-size: 16px;
+    padding-top: 19px;
+    width: 100%;
+}
+
+footer main .div1 .links :where(.p1, .p2) {
+    color: var(--grey-color);
+    font-size: 16px
+}
+
+footer main .div1 .links .p1 span {
+    color: var(--green-color);
+
+}
+
+footer main .div1 .links .p2 span {
+    color: var(--yellow-color);
+}
+
+footer main .div4 {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+footer main .div4 .links {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 30px;
+    width: 100%;
+}
+
+footer main .div4 .links button {
+    color: var(--yellow-color);
+    background: var(--red-color);
+    border: 1px solid var(--red-color);
+    cursor: pointer;
+    border-radius: 35px;
+    width: 100%;
+    height: 40px;
+    font-weight: bolder;
+    font-size: 16px;
+    transition: all 0.4s ease-in-out;
+}
+
+footer main .div4 .links button:hover {
+    background-color: transparent;
+    color: var(--red-color);
+}
+
+footer main .div4 .links .link {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 23px;
+    width: 100%;
+    margin-top: 15px;
+    font-size: 22px;
+}
+
+footer main .div4 .links .link i {
+    width: 35px;
+    border: 1px solid red;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+footer main .div4 .links #face {
+    border-color: #3163c8;
+    background-color: #3163c8;
+    transition: all 0.4s ease-in-out;
+
+}
+
+footer main .div4 .links #face:hover {
+    background-color: transparent;
+    color: #3163c8;
+}
+
+footer main .div4 .links #tw {
+    border-color: #076cdf;
+    background-color: #076cdf;
+    transition: all 0.4s ease-in-out;
+
+}
+
+footer main .div4 .links #tw:hover {
+    background-color: transparent;
+    color: #076cdf;
+}
+
+footer main .div4 .links #linked {
+    border-color: #0a78c2;
+    background-color: #0a75c2;
+    transition: all 0.4s ease-in-out;
+}
+
+footer main .div4 .links #linked:hover {
+    background-color: transparent;
+    color: #0a66c2;
+}
+
+footer main .div4 .links #you {
+    border-color: #ff0000;
+    background-color: #ff0000;
+    transition: all 0.4s ease-in-out;
+}
+
+footer main .div4 .links #you:hover {
+    background-color: transparent;
+    color: #ff0000;
+}
